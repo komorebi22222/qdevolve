@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="QDEvolve: two-stage behavior-grounded program evolution for cooperative and competitive multi-agent control. An anonymous research project.">
+  <meta name="theme-color" content="#ffffff">
+  <title>QDEvolve | Anonymous Research Project</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <noscript><style>[role="tablist"], .playback-toggle, .zoom-hint { display: none; } .tab-panel[hidden] { display: block; margin-top: 30px; }</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#top" aria-label="QDEvolve home"><span class="archive-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>QDEvolve</a>
+      <nav aria-label="Page navigation">
+        <a href="#demonstrations">Demos</a><a href="#method">Method</a><a href="#results">Results</a>
+        <a class="nav-paper" href="assets/paper.pdf" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="project-title">
+      <div class="container">
+        <p class="eyebrow">Program evolution <span aria-hidden="true">/</span> Multi-agent control</p>
+        <h1 id="project-title"><span class="title-name">QDEvolve<span class="sr-only">:</span></span><span class="title-main">Two-Stage Behavior-Grounded<br class="desktop-break"> Program Evolution</span><span class="title-sub">for Cooperative and Competitive Multi-Agent Control</span></h1>
+        <p class="authors">Anonymous Authors</p>
+        <div class="publication-links" aria-label="Research resources">
+          <a class="resource-button resource-paper" href="assets/paper.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 3h7l4 4v14H6V3h1Z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg>Paper</a>
+          <span class="resource-button resource-placeholder" aria-label="Code, coming soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg>Code<span class="coming-soon">Coming soon</span></span>
+          <span class="resource-button resource-placeholder" aria-label="arXiv, coming soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 4 14 16M8 4l11 12M5 20l5-7m4-3 5-6"/></svg>arXiv<span class="coming-soon">Coming soon</span></span>
+        </div>
+        <p class="hero-lead">Explore, retain, and refine different ways for a team to coordinate.</p>
+
+        <div class="teaser-grid" aria-label="Selected policy demonstrations">
+          <figure class="teaser-card">
+            <div class="teaser-video"><video class="teaser-clip" muted loop playsinline controls preload="metadata" poster="assets/posters/coop-crossing-poster.jpg" aria-label="Cooperative Crossing policy demonstration"><source src="assets/videos/coop-crossing.mp4" type="video/mp4"></video></div>
+            <figcaption><span class="teaser-number">01</span><div><strong>Cooperate</strong><span>VMAS · Crossing</span></div><span class="method-tag">QDEvolve</span></figcaption>
+          </figure>
+          <figure class="teaser-card">
+            <div class="teaser-video"><video class="teaser-clip" muted loop playsinline controls preload="metadata" poster="assets/posters/unified-escaping-pursuer-22101-poster.jpg" aria-label="Pursuit team policy demonstration"><source src="assets/videos/unified-escaping-pursuer-22101.mp4" type="video/mp4"></video></div>
+            <figcaption><span class="teaser-number">02</span><div><strong>Pursue &amp; escape</strong><span>VMAS · Unified environment</span></div><span class="method-tag">QDCoevolve</span></figcaption>
+          </figure>
+          <figure class="teaser-card">
+            <div class="teaser-video"><video class="teaser-clip" muted loop playsinline controls preload="metadata" poster="assets/posters/mctf-3v3-poster.jpg" aria-label="Three-versus-three capture the flag policy demonstration"><source src="assets/videos/mctf-3v3.mp4" type="video/mp4"></video></div>
+            <figcaption><span class="teaser-number">03</span><div><strong>Capture the flag</strong><span>PyQuaticus · 3 versus 3</span></div><span class="method-tag">QDCoevolve</span></figcaption>
+          </figure>
+        </div>
+        <div class="teaser-caption"><p>Programs coordinate teams across cooperative and competitive tasks.</p><button class="playback-toggle" id="teaser-playback" type="button" aria-pressed="false"><span class="playback-icon" aria-hidden="true">▶</span><span class="playback-label">Play previews</span></button></div>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Main results">
+      <div class="container highlight-grid">
+        <div class="highlight"><span class="highlight-label">Cooperative success</span><strong>77.30<span>%</span></strong><p><span class="gain">+9.05 pp</span> over the strongest baseline</p><span class="highlight-context">Ten VMAS tasks · QDEvolve</span></div>
+        <div class="highlight"><span class="highlight-label">Pursuit–escape Cross-play</span><strong>71.43<span>%</span></strong><p><span class="gain">+9.53 pp</span> over the strongest baseline</p><span class="highlight-context">Unified VMAS · QDCoevolve</span></div>
+        <div class="highlight"><span class="highlight-label">Capture the flag Cross-play</span><strong>80.95<span>%</span></strong><p><span class="gain">+9.52 pp</span> over the strongest baseline</p><span class="highlight-context">3v3 MCTF · QDCoevolve</span></div>
+      </div>
+    </section>
+
+    <section class="section abstract-section" id="abstract" aria-labelledby="abstract-title">
+      <div class="narrow-container">
+        <h2 id="abstract-title">Abstract</h2>
+        <div class="abstract-text">
+          <p>Large language model (LLM) program evolution searches for executable policies through generation, simulation and selection. In multi-agent control, task scores summarize outcomes but do not distinguish how agents divide roles, organize movement or coordinate actions. Search therefore needs to explore, retain and reuse different team behaviors. We introduce <strong>QDEvolve</strong>, a two-stage behavior-grounded method using quality-diversity (QD) search. It evaluates policies through quality vectors and behavioral measurements: behavior determines niche membership, while quality determines the representative retained within each niche.</p>
+          <p><strong>Pilot</strong> explores predefined team styles, selects behavioral descriptors from the resulting measurements and freezes the behavior map. <strong>Refine</strong> reuses archived policies as parents and reference programs, combining their control mechanisms with evaluation feedback to improve different coordination patterns. For competitive tasks, <strong>QDCoevolve</strong> adds a historical opponent curriculum. It combines rule opponents with discovered policies, favoring historical challengers that the current champion handles poorly. Retained policies thus support both program improvement and competitive evaluation.</p>
+          <p>We evaluate QDEvolve on ten VMAS cooperative tasks and QDCoevolve on unified pursuit–escape and three-versus-three capture the flag. Against LLM program-evolution baselines and competitive multi-agent reinforcement learning baselines, our methods achieve the highest cooperative success and competitive Cross-play points rates. They improve cooperative success and Cross-play points in pursuit–escape and capture the flag by <strong>9.05, 9.53 and 9.52 percentage points</strong>, respectively, over the strongest baseline in each comparison.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="method" aria-labelledby="method-title">
+      <div class="container">
+        <p class="section-kicker">The method</p><h2 id="method-title">Two stages, grounded in team behavior.</h2>
+        <p class="section-intro">Behavior determines where a policy belongs. Quality determines which policy to retain.</p>
+        <figure class="method-figure">
+          <button class="figure-zoom" type="button" data-zoom="method-image" aria-label="Enlarge method diagram"><img id="method-image" src="assets/figures/method.png" width="4000" height="3138" loading="lazy" alt="Four-panel method diagram: QDEvolve, QDCoevolve, Pilot, and Refine. Pilot establishes a behavior archive; Refine revises and evaluates policies. QDCoevolve adds a historical opponent curriculum."><span class="zoom-hint" aria-hidden="true">↗ Enlarge figure</span></button>
+          <figcaption>The shared Pilot–Refine framework, its competitive extension, and the two stages in detail. Icons and archive occupancy are schematic.</figcaption>
+        </figure>
+        <div class="method-steps">
+          <article class="method-step"><span class="step-label pilot-label">01 / Pilot</span><h3>Establish the behavior map</h3><p>Explore predefined team styles, evaluate quality and behavior, select behavioral descriptors, and freeze the map. Valid policies initialize the behavior archive.</p></article>
+          <article class="method-step"><span class="step-label refine-label">02 / Refine</span><h3>Improve archived policies</h3><p>Select parents and reference programs, revise policies using evaluation feedback, and assign candidates to niches. Replace a niche representative when quality improves.</p></article>
+        </div>
+        <div class="curriculum-note"><span class="curriculum-symbol" aria-hidden="true">↻</span><p><strong>For competition: QDCoevolve.</strong> A historical opponent curriculum combines rule opponents with discovered policies. Opponent rosters stay fixed within each curriculum stage; retained policies are reevaluated when the roster changes.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="demonstrations" aria-labelledby="demo-title">
+      <div class="container">
+        <p class="section-kicker">Policies in action</p><h2 id="demo-title">Cooperation. Interception. Team competition.</h2>
+        <p class="section-intro">Watch selected behaviors across the evaluation environments.</p>
+        <div class="tabs demo-tabs" role="tablist" aria-label="Demonstration environment">
+          <button id="demo-tab-cooperative" role="tab" aria-controls="demo-cooperative" aria-selected="true" tabindex="0" type="button">Cooperative tasks</button>
+          <button id="demo-tab-pursuit" role="tab" aria-controls="demo-pursuit" aria-selected="false" tabindex="-1" type="button">Pursuit–escape</button>
+          <button id="demo-tab-mctf" role="tab" aria-controls="demo-mctf" aria-selected="false" tabindex="-1" type="button">Capture the flag</button>
+        </div>
+        <div id="demo-cooperative" class="tab-panel" role="tabpanel" aria-labelledby="demo-tab-cooperative" tabindex="0">
+          <p class="panel-description">Ten robots coordinate to meet task-specific goals. Crossing and Coverage illustrate two of the ten cooperative tasks.</p>
+          <div class="demo-grid">
+            <figure class="demo-card"><video controls muted loop playsinline preload="none" poster="assets/posters/coop-crossing-poster.jpg" aria-label="Crossing demonstration"><source src="assets/videos/coop-crossing.mp4" type="video/mp4"></video><figcaption><span class="demo-index">01</span><div><h3>Crossing</h3><p>Reach assigned destinations through a narrow opening.</p></div></figcaption></figure>
+            <figure class="demo-card"><video controls muted loop playsinline preload="none" poster="assets/posters/new-coverage-2005-poster.jpg" aria-label="Coverage demonstration"><source src="assets/videos/new-coverage-2005.mp4" type="video/mp4"></video><figcaption><span class="demo-index">02</span><div><h3>Coverage</h3><p>Spread across the arena while maintaining safe spacing.</p></div></figcaption></figure>
+          </div>
+        </div>
+        <div id="demo-pursuit" class="tab-panel" role="tabpanel" aria-labelledby="demo-tab-pursuit" tabindex="0" hidden>
+          <p class="panel-description">A unified environment with separately optimized roles: Pursuers coordinate to intercept the Evader, while the Evader avoids interception.</p>
+          <div class="demo-grid">
+            <figure class="demo-card"><video controls muted loop playsinline preload="none" poster="assets/posters/unified-escaping-pursuer-22101-poster.jpg" aria-label="Pursuers demonstration"><source src="assets/videos/unified-escaping-pursuer-22101.mp4" type="video/mp4"></video><figcaption><span class="demo-index">01</span><div><h3>The pursuing team</h3><p>Coordinate movement to intercept the Evader.</p></div></figcaption></figure>
+            <figure class="demo-card"><video controls muted loop playsinline preload="none" poster="assets/posters/unified-escaping-runner-22102-poster.jpg" aria-label="Evader demonstration"><source src="assets/videos/unified-escaping-runner-22102.mp4" type="video/mp4"></video><figcaption><span class="demo-index">02</span><div><h3>The evading policy</h3><p>Respond to the Pursuers and avoid interception.</p></div></figcaption></figure>
+          </div>
+        </div>
+        <div id="demo-mctf" class="tab-panel" role="tabpanel" aria-labelledby="demo-tab-mctf" tabindex="0" hidden>
+          <p class="panel-description">Two three-agent teams compete to capture the opposing flag and return it home.</p>
+          <div class="demo-grid">
+            <figure class="demo-card"><video controls muted loop playsinline preload="none" poster="assets/posters/mctf-3v3-poster.jpg" aria-label="MCTF team play demonstration"><source src="assets/videos/mctf-3v3.mp4" type="video/mp4"></video><figcaption><span class="demo-index">01</span><div><h3>Three versus three</h3><p>Capture the opposing flag while responding to the other team.</p></div></figcaption></figure>
+            <figure class="demo-card"><video controls muted loop playsinline preload="none" poster="assets/posters/mctf-program-refinement-poster.jpg" aria-label="MCTF program refinement demonstration"><source src="assets/videos/mctf-program-refinement.mp4" type="video/mp4"></video><figcaption><span class="demo-index">02</span><div><h3>Program refinement</h3><p>A demonstration of changes in team behavior during refinement.</p></div></figcaption></figure>
+          </div>
+        </div>
+        <p class="figure-note">Videos illustrate policy behavior. Quantitative comparisons use the held-out evaluation reported below.</p>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <p class="section-kicker">Experimental results</p><h2 id="results-title">Final policies, evaluated on held-out scenes.</h2>
+        <p class="section-intro">Ten cooperative tasks and two competitive settings. The tables below reproduce the current paper.</p>
+        <figure class="performance-figure"><img src="assets/figures/performance.png" loading="lazy" alt="Performance overview: QDEvolve achieves 77.30 percent cooperative mean success; QDCoevolve achieves 71.43 percent pursuit–escape Cross-play points and 80.95 percent MCTF Cross-play points."><figcaption>Mean success for cooperation; Cross-play points rate for both competitive tasks. Figure labels are rounded to one decimal place.</figcaption></figure>
+
+        <div class="protocol-strip"><div><strong>100</strong><span>rounds per program-evolution method</span></div><div><strong>30 + 70</strong><span>Pilot + Refine for our methods</span></div><div><strong>Qwen3.6-27B</strong><span>shared program generator</span></div></div>
+        <p class="protocol-note">AdaEvolve, OpenEvolve, and ShinkaEvolve each use 100 evolution rounds. Pursuit–escape applies the budget separately to each controlled role. Competitive comparisons also include IPPO, MAPPO, VDN, and QMIX.</p>
+
+        <div class="tabs results-tabs" role="tablist" aria-label="Results by task">
+          <button id="results-tab-cooperative" role="tab" aria-controls="results-cooperative" aria-selected="true" tabindex="0" type="button">VMAS cooperative</button>
+          <button id="results-tab-pursuit" role="tab" aria-controls="results-pursuit" aria-selected="false" tabindex="-1" type="button">VMAS pursuit–escape</button>
+          <button id="results-tab-mctf" role="tab" aria-controls="results-mctf" aria-selected="false" tabindex="-1" type="button">Capture the flag</button>
+        </div>
+        <div id="results-cooperative" class="tab-panel result-panel" role="tabpanel" aria-labelledby="results-tab-cooperative" tabindex="0">
+          <div class="result-panel-heading"><div><h3>Ten cooperative tasks</h3><p>One final policy selected on 32 validation scenes, then tested once on 200 unseen scenes per task. The ten-task mean weights tasks equally.</p></div><span class="metric-badge">Success (%) ↑</span></div>
+          <div class="table-scroll" role="region" aria-label="Cooperative task results" tabindex="0"><table class="results-table" id="cooperative-table"><caption class="sr-only">Cooperative task success percentages from the current paper</caption><thead><tr><th scope="col">Task</th><th scope="col" class="ours-column">QDEvolve</th><th scope="col">AdaEvolve</th><th scope="col">OpenEvolve</th><th scope="col">ShinkaEvolve</th></tr></thead><tbody>
+            <tr><th scope="row">Aggregation</th><td class="ours-column"><strong>100.00</strong></td><td><strong>100.00</strong></td><td>0.00</td><td>0.00</td></tr>
+            <tr><th scope="row">Flocking</th><td class="ours-column"><strong>100.00</strong></td><td><strong>100.00</strong></td><td><strong>100.00</strong></td><td><strong>100.00</strong></td></tr>
+            <tr><th scope="row">Shaping</th><td class="ours-column"><strong>100.00</strong></td><td><strong>100.00</strong></td><td><strong>100.00</strong></td><td><strong>100.00</strong></td></tr>
+            <tr><th scope="row">Encircling</th><td class="ours-column"><strong>55.00</strong></td><td>40.50</td><td>0.00</td><td>0.00</td></tr>
+            <tr><th scope="row">Crossing</th><td class="ours-column"><strong>16.50</strong></td><td>0.00</td><td>0.00</td><td>0.00</td></tr>
+            <tr><th scope="row">Coverage</th><td class="ours-column"><strong>27.50</strong></td><td>0.00</td><td>0.00</td><td>0.00</td></tr>
+            <tr><th scope="row">Exploration</th><td class="ours-column"><strong>87.50</strong></td><td>75.50</td><td>42.00</td><td>52.50</td></tr>
+            <tr><th scope="row">Pursuing</th><td class="ours-column"><strong>100.00</strong></td><td><strong>100.00</strong></td><td><strong>100.00</strong></td><td><strong>100.00</strong></td></tr>
+            <tr><th scope="row">Bridging</th><td class="ours-column">86.50</td><td>66.50</td><td>0.00</td><td><strong>88.50</strong></td></tr>
+            <tr><th scope="row">Clustering</th><td class="ours-column"><strong>100.00</strong></td><td><strong>100.00</strong></td><td><strong>100.00</strong></td><td><strong>100.00</strong></td></tr>
+          </tbody><tfoot><tr><th scope="row">Ten-task mean</th><td class="ours-column"><strong>77.30</strong></td><td>68.25</td><td>44.20</td><td>54.10</td></tr></tfoot></table></div>
+          <p class="table-note">Bold indicates the best result in each row, including ties. QDEvolve improves the mean by 9.05 percentage points over AdaEvolve.</p>
+        </div>
+        <div id="results-pursuit" class="tab-panel result-panel" role="tabpanel" aria-labelledby="results-tab-pursuit" tabindex="0" hidden>
+          <div class="result-panel-heading"><div><h3>Unified pursuit–escape</h3><p>Final role policies selected on 24 validation games. Test evaluation uses 40 Official games and 42 Cross-play games, with matched initial states and balanced roles.</p></div><span class="metric-badge">Points rate (%) ↑</span></div>
+          <div class="table-scroll" role="region" aria-label="Pursuit–escape results" tabindex="0"><table class="results-table" id="pursuit-table"><caption class="sr-only">Pursuit–escape points rates from the current paper</caption><thead><tr><th scope="col">Method</th><th scope="col">Official</th><th scope="col" class="primary-column">Cross-play</th><th scope="col">Pooled</th></tr></thead><tbody>
+            <tr class="ours-row"><th scope="row">QDCoevolve <span class="ours-tag">Ours</span></th><td>75.00</td><td class="primary-column"><strong>71.43</strong></td><td><strong>73.17</strong></td></tr>
+            <tr><th scope="row">ShinkaEvolve</th><td>72.50</td><td class="primary-column">61.90</td><td>67.07</td></tr>
+            <tr><th scope="row">AdaEvolve</th><td>52.50</td><td class="primary-column">50.00</td><td>51.22</td></tr>
+            <tr><th scope="row">MAPPO</th><td>50.00</td><td class="primary-column">50.00</td><td>50.00</td></tr>
+            <tr><th scope="row">OpenEvolve</th><td>57.50</td><td class="primary-column">47.62</td><td>52.44</td></tr>
+            <tr><th scope="row">VDN</th><td><strong>82.50</strong></td><td class="primary-column">42.86</td><td>62.20</td></tr>
+            <tr><th scope="row">IPPO</th><td>50.00</td><td class="primary-column">38.10</td><td>43.90</td></tr>
+            <tr><th scope="row">QMIX</th><td>50.00</td><td class="primary-column">38.10</td><td>43.90</td></tr>
+          </tbody></table></div>
+          <p class="table-note">Ranked by Cross-play, the primary competitive metric. Bold indicates the best result in each column. The advantage over ShinkaEvolve is 9.53 percentage points.</p>
+        </div>
+        <div id="results-mctf" class="tab-panel result-panel" role="tabpanel" aria-labelledby="results-tab-mctf" tabindex="0" hidden>
+          <div class="result-panel-heading"><div><h3>Three-versus-three capture the flag</h3><p>One final policy selected on 24 validation games. Test evaluation uses 40 Official games and 42 Cross-play games, with matched initial states and balanced team roles.</p></div><span class="metric-badge">Points rate (%) ↑</span></div>
+          <div class="table-scroll" role="region" aria-label="Capture the flag results" tabindex="0"><table class="results-table" id="mctf-table"><caption class="sr-only">MCTF points rates from the current paper</caption><thead><tr><th scope="col">Method</th><th scope="col">Official</th><th scope="col" class="primary-column">Cross-play</th><th scope="col">Pooled</th></tr></thead><tbody>
+            <tr class="ours-row"><th scope="row">QDCoevolve <span class="ours-tag">Ours</span></th><td><strong>98.75</strong></td><td class="primary-column"><strong>80.95</strong></td><td><strong>89.63</strong></td></tr>
+            <tr><th scope="row">ShinkaEvolve</th><td>92.50</td><td class="primary-column">71.43</td><td>81.71</td></tr>
+            <tr><th scope="row">OpenEvolve</th><td>63.75</td><td class="primary-column">67.86</td><td>65.85</td></tr>
+            <tr><th scope="row">AdaEvolve</th><td>75.00</td><td class="primary-column">61.90</td><td>68.29</td></tr>
+            <tr><th scope="row">MAPPO</th><td>76.25</td><td class="primary-column">53.57</td><td>64.63</td></tr>
+            <tr><th scope="row">VDN</th><td>58.75</td><td class="primary-column">28.57</td><td>43.29</td></tr>
+            <tr><th scope="row">IPPO</th><td>48.75</td><td class="primary-column">26.19</td><td>37.20</td></tr>
+            <tr><th scope="row">QMIX</th><td>33.75</td><td class="primary-column">9.52</td><td>21.34</td></tr>
+          </tbody></table></div>
+          <p class="table-note">Ranked by Cross-play, the primary competitive metric. Bold indicates the best result in each column. The advantage over ShinkaEvolve is 9.52 percentage points.</p>
+        </div>
+        <aside class="metric-explainer"><h3>How competitive scores are reported</h3><p><strong>Points rate = (wins + 0.5 × draws) / games.</strong> Official evaluates four common rule opponents. Cross-play evaluates the other seven compared methods. Pooled weights all 82 games equally. The two competitive tasks use separate opponent pools.</p></aside>
+      </div>
+    </section>
+
+    <section class="section" id="tokens" aria-labelledby="tokens-title">
+      <div class="container token-layout">
+        <div class="token-copy"><p class="section-kicker">Token usage</p><h2 id="tokens-title">Higher Cross-play points.<br>Fewer reported tokens.</h2><p>On MCTF, QDCoevolve reaches <strong>80.95%</strong> Cross-play points with approximately <strong>3.53 million</strong> LLM tokens.</p><p>Compared with ShinkaEvolve, this is a <strong>9.52-point</strong> gain with about <strong>59% fewer</strong> reported tokens.</p><span class="token-footnote">Token totals are approximate, as reported in the paper.</span></div>
+        <figure class="token-figure"><img src="assets/figures/tokens.svg" loading="lazy" alt="MCTF token usage versus Cross-play points: QDCoevolve 3.53 million and 80.95 percent, ShinkaEvolve 8.63 million and 71.43 percent, AdaEvolve 9.64 million and 61.90 percent, OpenEvolve 4.64 million and 67.86 percent."><figcaption>Each point is one method’s selected policy, evaluated over 42 Cross-play games.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="components" aria-labelledby="components-title">
+      <div class="container">
+        <p class="section-kicker">Component evidence</p><h2 id="components-title">What contributes to performance?</h2>
+        <p class="section-intro">Ablations examine multidimensional policy evaluation (MPE), Pilot, and the historical opponent curriculum.</p>
+        <div class="ablation-grid">
+          <article class="ablation-block"><div class="ablation-title"><span class="small-label">Cooperation</span><h3>VMAS mean success</h3></div><div class="table-scroll"><table class="results-table compact-table" id="coop-ablation-table"><caption class="sr-only">Cooperative ablation mean success percentages</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Success (%)</th></tr></thead><tbody><tr class="ours-row"><th scope="row">Full QDEvolve</th><td><strong>77.30</strong></td></tr><tr><th scope="row">w/o MPE</th><td>61.25</td></tr><tr><th scope="row">w/o Pilot</th><td>63.75</td></tr><tr><th scope="row">w/o Both</th><td>54.95</td></tr></tbody></table></div><p class="table-note">Ten equally weighted tasks; 200 test scenes per task. “Both” removes MPE and Pilot.</p></article>
+          <article class="ablation-block"><div class="ablation-title"><span class="small-label">Competition</span><h3>Cross-play points</h3></div><div class="table-scroll"><table class="results-table compact-table" id="competitive-ablation-table"><caption class="sr-only">Competitive ablation Cross-play points percentages</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Pursuit–escape</th><th scope="col">MCTF</th></tr></thead><tbody><tr class="ours-row"><th scope="row">Full QDCoevolve</th><td><strong>71.43</strong></td><td><strong>80.95</strong></td></tr><tr><th scope="row">w/o MPE</th><td>42.86</td><td>57.14</td></tr><tr><th scope="row">w/o Pilot</th><td>64.29</td><td>69.05</td></tr><tr><th scope="row">w/o History</th><td>57.14</td><td>73.81</td></tr></tbody></table></div><p class="table-note">42 Cross-play games per task. History denotes the opponent curriculum with reevaluation.</p></article>
+        </div>
+        <p class="ablation-budget">All configurations use 100 evolution rounds: 30 Pilot + 70 Refine when Pilot is retained, and 100 Refine rounds when it is removed. Pursuit–escape applies this budget separately to each controlled role.</p>
+      </div>
+    </section>
+
+    <section class="paper-section" aria-labelledby="paper-title"><div class="narrow-container"><span class="archive-mark footer-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><h2 id="paper-title">Read the paper</h2><p>QDEvolve: Two-Stage Behavior-Grounded Program Evolution<br>for Cooperative and Competitive Multi-Agent Control</p><a class="resource-button resource-paper" href="assets/paper.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 3h7l4 4v14H6V3h1Z"/><path d="M14 3v5h4M9 12h6M9 16h6"/></svg>Paper <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><span>QDEvolve <span aria-hidden="true">·</span> Anonymous research project</span><span>Code and arXiv coming soon.</span></div></footer>
+  <dialog class="figure-dialog" id="figure-dialog" aria-label="Enlarged method diagram"><button class="dialog-close" type="button" aria-label="Close enlarged figure">Close <span aria-hidden="true">×</span></button><img src="assets/figures/method.png" alt="Enlarged four-panel QDEvolve method diagram"></dialog>
+</body>
+</html>
